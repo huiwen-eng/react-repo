@@ -57,6 +57,7 @@ To get most out of it, do not get limited by the technologies used in this sampl
 - [🚄 Performance](docs/performance.md)
 - [🌐 Deployment](docs/deployment.md)
 - [📚 Additional Resources](docs/additional-resources.md)
+- [🍎 The Apple Story](docs/apple-story.md)
 
 ## Contributing
 
